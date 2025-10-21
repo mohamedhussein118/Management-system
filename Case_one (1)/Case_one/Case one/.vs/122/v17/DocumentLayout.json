@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Eng.Mohamed\uD83D\uDE09\uD83E\uDD19\\Desktop\\Case_one\\Case one\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5660A55-0691-4E19-972E-16DE9E72592B}|case one\\case one.csproj|c:\\users\\eng.mohamed\uD83D\uDE09\uD83E\uDD19\\desktop\\case_one\\case one\\case one\\admin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B5660A55-0691-4E19-972E-16DE9E72592B}|case one\\case one.csproj|solutionrelative:case one\\admin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5660A55-0691-4E19-972E-16DE9E72592B}|case one\\case one.csproj|c:\\users\\eng.mohamed\uD83D\uDE09\uD83E\uDD19\\desktop\\case_one\\case one\\case one\\employee.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B5660A55-0691-4E19-972E-16DE9E72592B}|case one\\case one.csproj|solutionrelative:case one\\employee.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Admin.xaml",
+              "DocumentMoniker": "C:\\Users\\Eng.Mohamed\uD83D\uDE09\uD83E\uDD19\\Desktop\\Case_one\\Case one\\case one\\Admin.xaml",
+              "RelativeDocumentMoniker": "case one\\Admin.xaml",
+              "ToolTip": "C:\\Users\\Eng.Mohamed\uD83D\uDE09\uD83E\uDD19\\Desktop\\Case_one\\Case one\\case one\\Admin.xaml",
+              "RelativeToolTip": "case one\\Admin.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-20T08:48:22.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.xaml",
+              "DocumentMoniker": "C:\\Users\\Eng.Mohamed\uD83D\uDE09\uD83E\uDD19\\Desktop\\Case_one\\Case one\\case one\\Employee.xaml",
+              "RelativeDocumentMoniker": "case one\\Employee.xaml",
+              "ToolTip": "C:\\Users\\Eng.Mohamed\uD83D\uDE09\uD83E\uDD19\\Desktop\\Case_one\\Case one\\case one\\Employee.xaml",
+              "RelativeToolTip": "case one\\Employee.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-20T08:48:10.765Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
